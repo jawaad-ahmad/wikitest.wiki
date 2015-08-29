@@ -1,5 +1,5 @@
 * [[One]]
-* [[alpha/Two]]
+* [[Two]]
 * [[Three]]
     * [[Four]]
     * Five
